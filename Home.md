@@ -8,4 +8,8 @@
 
 [4. Publish](https://github.com/AlexandraIonescu1/database-project/wiki/4.-Publish)
 
-[5. Advantages](https://github.com/AlexandraIonescu1/database-project/wiki/5.-Advantges)
+[5. Changing database Objects](https://github.com/AlexandraIonescu1/database-project/wiki/5.-Changing-database-objects)
+
+[6. Publish](https://github.com/AlexandraIonescu1/database-project/wiki/6.-Publish)
+
+[7. Advantages](https://github.com/AlexandraIonescu1/database-project/wiki/5.-Advantges)
