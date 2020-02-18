@@ -6,7 +6,7 @@
 
 [3. Create Database Project](https://github.com/AlexandraIonescu1/database-project/wiki/3.-Creating-Database-Project)
 
-[4. Publish](https://github.com/AlexandraIonescu1/database-project/wiki/4.-Publish)
+[4. Integrate to Source Control](https://github.com/AlexandraIonescu1/database-project/wiki/4.-Integrate-to-source-control)
 
 [5. Changing database Objects](https://github.com/AlexandraIonescu1/database-project/wiki/5.-Changing-database-objects)
 
