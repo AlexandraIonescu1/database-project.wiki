@@ -8,8 +8,10 @@
 
 [4. Integrate to Source Control](https://github.com/AlexandraIonescu1/database-project/wiki/4.-Integrate-to-source-control)
 
-[5. Changing database Objects](https://github.com/AlexandraIonescu1/database-project/wiki/5.-Changing-database-objects)
+[5. Changing Database Objects]()
 
-[6. Publish](https://github.com/AlexandraIonescu1/database-project/wiki/6.-Publish)
+[6. Changing database Objects](https://github.com/AlexandraIonescu1/database-project/wiki/5.-Changing-database-objects)
 
-[7. Advantages](https://github.com/AlexandraIonescu1/database-project/wiki/5.-Advantges)
+[7. Publish](https://github.com/AlexandraIonescu1/database-project/wiki/6.-Publish)
+
+[8. Advantages](https://github.com/AlexandraIonescu1/database-project/wiki/7.-Advantges)
